@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+PyMuPDF
+openpyxl
+reportlab
+sentence-transformers
